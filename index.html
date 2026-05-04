@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY BOOKMARKS</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: #1c1e21;
+            margin-bottom: 30px;
+        }
+
+        .bookmarks {
+            background-color: #fff;
+            padding: 40px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 95%;
+            max-width: 1100px;
+        }
+
+        ol {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 0;
+            margin: 0;
+            list-style-type: none;
+            gap: 20px; /* Space between cards */
+        }
+
+        li {
+            flex: 0 1 calc(33.333% - 40px); /* Exact 3-column layout */
+            min-width: 250px; /* Prevents cards from getting too skinny */
+            margin-bottom: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            box-sizing: border-box;
+            transition: transform 0.3s;
+        }
+
+        li:hover {
+            transform: translateY(-7px  ) translateX(-3px
+            ) ;
+        }
+        
+
+        strong {
+            display: block;
+            min-height: 3em; /* Keeps titles aligned even if text wraps */
+            font-size: 0.95rem;
+            color: #444;
+            margin-bottom: 10px;
+        }
+
+        img {
+            display: block;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            max-width: 180px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        a {
+            color: #1a6ac0;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .other{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+
+               
+            transform: translateY(+10px  ) 
+            
+        }
+        .back{
+            background-color: #a7c9f5;
+            padding: 40px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(204, 91, 91, 0.1);
+            width: 95%;
+            max-width: 1100px;
+            margin-top: 30px;
+            ;
+        }
+
+        li {
+    flex: 0 1 calc(33.333% - 40px);
+    min-width: 250px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    transition: all 0.3s ease; /* Smooth transition for the shadow */
+    
+    /* 1. ADD BASE SHADOW HERE */
+    background-color: #fff; /* Ensures shadow is visible */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); 
+}
+
+li:hover {
+    transform: translateY(-7px) translateX(-3px);
+    
+    /* 2. ADD STRONGER SHADOW ON HOVER */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            li {
+                flex: 0 1 calc(50% - 20px); /* 2 columns on tablets */
+            }
+        }
+
+        @media (max-width: 480px) {
+            li {
+                flex: 0 1 100%; /* 1 column on phones */
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>MY BOOKMARKS</h1>
+
+    <div class="bookmarks">
+        <ol>
+            <li>
+                <strong>BOOK-KEEPING AND ACCOUNTANCY</strong>
+                <a href="https://ebooks.ebalbharati.in/pdfs/1203020425.pdf" target="_blank">
+                    <img src="https://books.ebalbharati.in/BookCovers/1203020425.jpg" alt="BOOK-KEEPING">
+                </a>
+                <a href="https://ebooks.ebalbharati.in/pdfs/1203020425.pdf" target="_blank">Download PDF</a>
+            </li>
+
+            <li>
+                <strong>INFORMATION TECHNOLOGY</strong>
+                <a href="https://ebooks.ebalbharati.in/pdfs/1203010499.pdf" target="_blank">
+                    <img src="https://books.ebalbharati.in/BookCovers/1203010499.jpg" alt="IT">
+                </a>
+                <a href="https://ebooks.ebalbharati.in/pdfs/1203010499.pdf" target="_blank">Download PDF</a>
+            </li>
+
+            <li>
+                <strong>ENGLISH</strong>
+                <a href="https://ebalbharati.in" target="_blank">
+                    <img src="https://books.ebalbharati.in/BookCovers/1203040026.jpg" alt="ENGLISH">
+                </a>
+                <a href="https://ebalbharati.in" target="_blank">Download PDF</a>
+            </li>
+
+            <li>
+                <strong>ECONOMICS</strong>
+                <a href="https://ebooks.ebalbharati.in/pdfs/1203020029.pdf" target="_blank">
+                    <img src="https://books.ebalbharati.in/BookCovers/1203020029.jpg" alt="ECONOMICS">
+                </a>
+                <a href="https://ebooks.ebalbharati.in/pdfs/1203020029.pdf" target="_blank">Download PDF</a>
+            </li>
+
+            <li>
+                <strong>ORGANISATION OF COMMERCE AND MANAGEMENT</strong>
+                <a href="https://ebooks.ebalbharati.in/pdfs/1203020416.pdf" target="_blank">
+                    <img src="https://books.ebalbharati.in/BookCovers/1203020416.jpg" alt="OCM">
+                </a>
+                <a href="https://ebooks.ebalbharati.in/pdfs/1203020416.pdf" target="_blank">Download PDF</a>
+            </li>
+
+            <li>
+                <strong>SECRETARIAL PRACTICE</strong>
+                <a href="https://ebooks.ebalbharati.in/pdfs/1203020417.pdf" target="_blank">
+                    <img src="https://books.ebalbharati.in/BookCovers/1203020417.jpg" alt="SP">
+                </a>
+                <a href="https://ebooks.ebalbharati.in/pdfs/1203020417.pdf" target="_blank">Download PDF</a>
+            </li>
+        </ol>
+    </div>
+ <h2>OTHER IMPORTANT BOOKMARKS</h2>
+
+    <div  class="back">
+        <ol>
+            
+            <li  class="other"><a href="https://youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w&si=ajaTcK6abMIjLwfw" target="_blank"?>
+                <img src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDWfGPsuQKuWateaRbWeBo1MDhM3A" alt="sigma web development"  >  
+            
+            <a href="https://youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w&si=ajaTcK6abMIjLwfw" target="_blank">Sigma Web Development</a></li>
+
+            <li  class="other"><a href="https://juniorcollegeteacher.blogspot.com/2020/03/expansion-of-idea.html" target="_blank"?>
+                <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgmWkCRSpLBdXmS58YfwleJ_gMAZVyGomA-gjUtt6O1LBINR_YdbOG-4zBS3MyaW7EmvBuUxJ3QDbADWXsy1akOBP41BoPwxWdS_jhOihVym9BjkBu7z4NjHpResEviZz98RjFjieBT11XDaZllhepp_IvG9ORwIi-p13MOPMTwqIrq7XEXqV-AruDMHCM=s485" alt=""  >  
+            
+            <a href="https://juniorcollegeteacher.blogspot.com/2020/03/expansion-of-idea.html" target="_blank">ENGLISH LITRATURE</a></li>
+
+            
+
+        </ol>
+
+    </div>
+
+</body>
+</html>
